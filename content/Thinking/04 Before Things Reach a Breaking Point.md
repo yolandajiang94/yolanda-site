@@ -17,7 +17,7 @@ Once I made a decision, I was usually very decisive and rarely hesitated again. 
 
 For a while, as I reflected on my past experiences, I kept asking myself:
 
-**Why did I allow this to happen?**
+**Why did I allow** **it** **to happen?**
 
 I found it difficult to understand why I had allowed others to treat me that way for so long.
 
@@ -29,9 +29,9 @@ It offered a different question:
 
 This question led me to look back on my experiences from a different perspective.
 
-In my interactions with others, some problems only became apparent gradually. Sometimes, even when I felt uncomfortable, it was difficult to understand exactly what was wrong. I would try to communicate and work things out, but my efforts were not always taken seriously or met with a response.
+In my relationships with others, some problems only became apparent over time. Sometimes, even when I felt uncomfortable, it was difficult to understand exactly what was wrong. I would try to communicate and work things out, but my efforts were not always taken seriously or met with a response.
 
-In the past, I focused more on solving the problems in front of me. I rarely took a step back to consider what these recurring problems and the way others responded to them revealed about our patterns of interaction.
+In the past, I focused more on solving the problems in front of me. I rarely took a step back to consider what these recurring problems and the way others responded to them revealed about the patterns in our relationships.
 
 I also gradually realized that when dealing with these problems, I tended to focus on what I could change about myself. I would repeatedly think about how I should understand the situation, how I should express myself, what else I could do, and how to deal with my own emotions.
 
@@ -39,7 +39,7 @@ Even when I had a fairly clear understanding of the problem, I sometimes did not
 
 When my attempts to communicate and work things out did not lead to any real change, did I ever reconsider the situation I was in? Did I recognize that I had other options besides continuing to try to solve the problem?
 
-**I do not necessarily have to keep adjusting myself. I can also make new choices about how I interact with others and whether to let things continue as they are, based on how they behave.**
+**I do not necessarily have to keep adjusting myself.** Based on how others behave, I can also make new choices about how I approach my relationships with them and whether to continue those relationships at all.
 
 I gradually realized that, often, it was not that I had no choice. I was simply not making full use of the choices I already had.
 
